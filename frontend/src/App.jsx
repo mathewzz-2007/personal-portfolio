@@ -8,7 +8,9 @@ function App() {
   const [error, setError] = useState('')
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/projects')
+    
+fetch('https://personal-portfolio-grd4.onrender.com/api/projects')
+
       .then((response) => {
         if (!response.ok) {
           throw new Error('Failed to fetch projects')
